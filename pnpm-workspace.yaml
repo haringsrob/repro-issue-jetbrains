@@ -1,0 +1,4 @@
+packages:
+  - "packages/laravel"
+  - "packages/shared"
+  - "packages/frontend"
